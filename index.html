@@ -8,12 +8,12 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;padding:0 5vw;max-width:1360px;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;color:#111;background:white}a{color:inherit;text-underline-offset:4px}button,input,.cta{font:inherit;color:inherit;border:1px solid #ddd;border-radius:13px;padding:12px 17px;background:white}button,summary,.cta{cursor:pointer;font-weight:650}button:hover,summary:hover{background:#f5f5f5}:focus-visible{outline:3px solid #3169ff;outline-offset:3px}header,footer,.row,.brand,.status{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:23px 0;border-bottom:1px solid #ddd}.brand{font-size:21px;letter-spacing:-1px;font-weight:850}.brand svg{width:40px}nav{display:flex;background:#f3f3f3;border-radius:30px;padding:4px}nav button{padding:5px 13px;font-size:14px;border:0;background:none;border-radius:25px}[aria-pressed=true],.badge,.cta{background:#111;color:white}.hero{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;margin:64px 0}h1{font-size:clamp(60px,7.5vw,101px);letter-spacing:-.065em;line-height:1.04;margin:0;font-weight:900}h1 span{display:block;color:#aaa;margin-top:.13em}html:lang(en) h1{font-size:clamp(44px,5.65vw,76px)}p,small,footer{color:#595959}p{margin:12px 0 22px}.intro{max-width:470px;margin:26px 0 0;font-size:18px}.panel,article{border:1px solid #dedede;border-radius:26px;padding:clamp(22px,2.55vw,36px);min-width:0}.panel{box-shadow:0 16px 48px #0000000a}.badge,.status{font-size:14px;border-radius:24px;padding:7px 14px;font-weight:650}time{font:600 18px ui-monospace,monospace;display:flex;align-items:center;gap:7px}svg{width:22px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}progress{appearance:none;width:100%;height:7px;display:block;margin:20px 0 6px;border:none;background:#eee;border-radius:8px;overflow:hidden}progress::-webkit-progress-bar{background:#eee}progress::-webkit-progress-value{background:#111}progress::-moz-progress-bar{background:#111}h2{font-size:clamp(26px,2.5vw,36px);letter-spacing:-.04em;line-height:1.2;margin:28px 0 0}.demo{display:flex;align-items:center;justify-content:space-evenly;background:#f6f6f6;padding:20px 6px;border-radius:16px;margin:18px 0}.demo svg{width:34px;stroke-width:1.5}.demo span{display:grid;justify-items:center;gap:6px;font-size:14px}.demo b{color:#888;font-size:24px}input{min-width:0;flex:1;padding-inline:12px}.cta{display:block;text-align:center;text-decoration:none;width:100%;margin-top:14px;padding:14px}.cta:hover{background:#333}#msg:not(:empty){color:#a02717;margin-top:10px}#back,#manual{width:100%;margin-top:12px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{position:relative;padding:26px}article p{font-size:15px;margin-bottom:0}.status{background:#f4f4f4;color:#595959;padding:5px 12px;gap:5px}.status svg{width:16px}.num{font:600 15px monospace}h3{font-size:23px;letter-spacing:-.03em;margin:30px 0 0}h3 a{text-decoration:none}h3 a:after{content:'';position:absolute;inset:0;border-radius:26px}article:has(a):hover{border-color:black}.faq{margin:68px 0}.faq h2{margin-bottom:24px}details,footer{border-top:1px solid #ddd}summary{padding:19px 0;list-style:none;font-size:18px}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}footer{padding:24px 0 40px;font-size:14px;flex-wrap:wrap}[hidden]{display:none!important}
 @media(max-width:850px){.hero,.cards{grid-template-columns:1fr;gap:24px}.hero{margin:32px 0 24px}h1{font-size:clamp(50px,15vw,90px)}html:lang(en) h1{font-size:11vw}.intro{font-size:16px;margin-top:16px}header{padding:15px 0}.brand{font-size:18px;gap:6px}.brand svg{width:32px}nav button{padding:5px 9px}.panel,article{padding:20px}.cards{gap:12px}h3{margin-top:14px}.faq{margin:42px 0}.badge{padding:6px 10px}time{font-size:16px}}
-</style>
-<header><div class="brand"><svg viewBox="0 0 44 40" aria-hidden="true"><path fill="#111" d="M6 15C-4 5 11-4 16 6Q22 4 28 6C34-4 48 6 38 15C54 46-10 46 6 15Z"/><g stroke="white" stroke-width="3"><path d="M14 17v2m16-2v2"/><path d="M17 25q2 5 5 0 3 5 5 0M21 23h2"/></g></svg>Piko Wave</div><nav><button id="zh" lang="zh">中文</button><button id="en" lang="en">English</button></nav></header>
-<main><div class="hero"><div><h1 id="title"></h1><p class="intro" id="intro"></p></div>
-<section class="panel" aria-labelledby="heading"><div class="row"><b class="badge" id="step"></b><time id="clock"></time></div><progress max="3" value="0" id="bar"></progress><small id="count"></small>
-<div aria-live="polite" aria-atomic="true"><h2 id="heading"></h2></div><div id="action"></div><div id="msg" role="alert"></div><button hidden id="manual"></button></section></div>
-<section class="cards" id="cards"></section><section class="faq"><h2 id="faqTitle"></h2><div id="questions"></div></section></main>
+</style><link rel="stylesheet" href="design.css">
+<header><div class="brand">🐻 Piko Wave</div><nav><button id="zh" lang="zh">中文</button><button id="en" lang="en">English</button></nav></header>
+<main><div class="hero"><div><h1 id="title"></h1><p class="intro" id="intro"></p><div class="seals" id="seals"></div><small id="source"></small></div><div class="rail"><div class="timer"><strong id="timeLabel"></strong><time id="clock"></time></div>
+<section class="panel" aria-labelledby="heading"><div class="row"><b class="badge" id="step"></b></div><progress max="3" value="0" id="bar"></progress><small id="count"></small>
+<div aria-live="polite" aria-atomic="true"><h2 id="heading"></h2></div><div id="action"></div><div id="msg" role="alert"></div><button hidden id="manual"></button></section></div></div>
+<div class="sectionhead"><h2 id="collection"></h2><small id="caption"></small></div><section class="cards" id="cards"></section><section class="faq"><h2 id="faqTitle"></h2><div id="questions"></div></section></main>
 <footer><a href="https://x.com/HeyPikoWave">@HeyPikoWave · <span id="name"></span></a><span id="date"></span></footer>
 <script>
 'use strict';
@@ -32,8 +32,8 @@ function resources(open){
  const items=[
  [t('免费 .com 域名','Free .com domain'),t('Northwest First Domain Free：第一个域名免费（≤$25/年），续费也免；需绑卡验证（不扣费）。','Northwest First Domain Free: your first domain (up to $25/year) and renewals are free. Verify your card at no charge.'),'https://www.northwestregisteredagent.com/domains/domain-name-search'],
  [t('免费静态托管','Free static hosting'),t('Cloudflare Pages 免费套餐，全球 CDN。','Cloudflare Pages free plan with a global CDN.'),'https://pages.cloudflare.com/'],
- [t('熊宝聊译','Piko Chat Translator'),t('TwoStrangers 聊天翻译插件，MIT 开源。使用谷歌翻译，不需要 API key。','TwoStrangers is an MIT-licensed chat extension. It uses Google Translate without an API key.'),'https://github.com/chensibo2049/two-strangers-translator']];
- $('cards').innerHTML=items.map(([name,text,url],i)=>`<article><div class="row"><span class="num">/ 0${i+1}</span><span class="status">${open?t('已解锁 ↗','Unlocked ↗'):icon('M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3M12 15v2')+t('已锁定','Locked')}</span></div><h3>${open?`<a href="${url}" ${target}>${name}</a>`:name}</h3><p>${text}</p></article>`).join('');
+ [t('免费域名邮箱','Free domain email'),t('把自己的域名变成 you@你的域名，再免费转发到现有邮箱。','Forward you@your-domain to your existing inbox for free.'),'https://www.cloudflare.com/products/email-routing/']];
+ $('cards').innerHTML=items.map(([name,text,url],i)=>`<a class="photo" ${open?`href="${url}" ${target}`:'aria-disabled="true"'}><img src="assets/hero-${['domain','hosting','email'][i]}.png" alt=""><div class="overlay"><small>${['NORTHWEST','CLOUDFLARE','CLOUDFLARE'][i]}　/　${[t('首域免费','First domain free'),t('免费套餐','Free plan'),t('免费','Free')][i]}</small><h3>${name}</h3><p>${text}</p><span class="status">${open?t('已解锁 ↗','Unlocked ↗'):t('已锁定','Locked')}</span></div></a>`).join('');
 }
 function render(){
  draft=$('post')?.value??draft;
@@ -41,8 +41,8 @@ function render(){
  const n=Math.min(3,s.done+1), done=expired?0:s.done;
  document.documentElement.lang=t('zh-CN','en');document.title=t('0 元出海','Go global for $0')+' · Piko Wave';
  $('zh').setAttribute('aria-pressed',!english);$('en').setAttribute('aria-pressed',english);
- $('title').innerHTML=t('免费域名<br>免费托管<br>熊宝聊译<span>0 元出海</span>','Free domain<br>Free hosting<br>Piko Translate<span>Go global for $0</span>');
- $('intro').textContent=t('三个官方入口，三步解锁。直接来自 Northwest、Cloudflare 和熊宝的开源项目。','Three official links, three steps. Straight from Northwest, Cloudflare and Piko’s open-source project.');
+ $('title').innerHTML=t('免费域名<br>免费托管<br>免费邮箱<span>0 元出海</span>','Free domain<br>Free hosting<br>Free email<span>Go global for $0</span>');
+ $('intro').textContent=t('三个官方入口，三步解锁。直接来自 Northwest 和 Cloudflare。','Three official links, three steps. Straight from Northwest and Cloudflare.');
  $('step').textContent=expired?t('已过期','Expired'):t(`第 ${n} 步，共 3 步`,`Step ${n} of 3`);
  $('count').textContent=t('已完成','Completed')+` ${done} / 3`;$('bar').value=done;$('bar').setAttribute('aria-label',$('count').textContent);
  $('heading').textContent=expired?t('已过期','Expired'):[t('粘贴帖子链接','Paste the post link'),t('关注 @HeyPikoWave','Follow @HeyPikoWave'),t('你已解锁','You’re in!')][n-1];
@@ -51,7 +51,7 @@ function render(){
  if(expired){a.innerHTML=`<button class="cta" id="restart">${t('重新开始','Start again')}</button>`;$('restart').onclick=()=>{s=fresh();draft='';render()}}
  else if(n===1){
  a.innerHTML=`<p><a href="https://x.com/HeyPikoWave" ${target}>${t('打开这条帖子','Open this post')}</a>${t('，点击分享，然后复制链接并粘贴到这里。',', tap Share, then copy the link and paste it here.')}</p>
- <div class="demo"><span>${icon('M12 15V2m-5 5 5-5 5 5M4 13v6q0 2 2 2h12q2 0 2-2v-6')}01 · ${t('分享','Share')}</span><b aria-hidden="true">→</b><span>${icon('M9 14a5 5 0 0 1 0-7l4-4a5 5 0 0 1 7 7l-2 2M15 10a5 5 0 0 1 0 7l-4 4a5 5 0 0 1-7-7l2-2')}02 · ${t('复制链接','Copy link')}</span></div>
+ <div class="examples">${['share','copy'].map((v,i)=>`<figure><img src="assets/step-${v}.png" alt=""><figcaption>0${i+1}　${i?t('复制链接','Copy link'):t('点击分享','Tap Share')}</figcaption></figure>`).join('')}</div>
  <form><div class="row"><input id="post" aria-label="${t('帖子链接','Post link')}" aria-describedby="msg" inputmode="url" autocomplete="off" placeholder="x.com/HeyPikoWave/status/..."><button type="button" id="paste">${t('粘贴','Paste')}</button></div><button class="cta">${t('继续','Continue')} →</button></form>`;
  const input=$('post');input.value=draft;
  $('paste').onclick=async()=>{try{input.value=await navigator.clipboard.readText()}catch{}input.focus()};
@@ -62,13 +62,17 @@ function render(){
  $('back').onclick=()=>{s.done=0;s.pendingAt=s.leftAt=null;render()};
  }else a.innerHTML=`<p>${t('点击下方卡片，直达三个官方入口。','Choose a card below to open the official site.')}</p><a class="cta" href="#cards">${t('查看三件套','Explore the kit')} ↓</a>`;
  resources(!expired&&done===3);
+ $('timeLabel').textContent=t('请在以下时间内完成','Complete within');
+ $('collection').textContent=t('你将解锁','Inside the kit');$('caption').textContent=t('三个官方入口，每个对应一个链接','Three official resources, one link each');
+ $('source').textContent=t('Northwest、Cloudflare 的官方入口','Official links from Northwest and Cloudflare');
+ $('seals').innerHTML=['M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20','M6 18a5 5 0 1 1 0-10 7 7 0 0 1 13 2 4 4 0 1 1 0 8Z','M2 5h20v14H2zM2 5l10 8L22 5'].map(icon).join('');
  $('faqTitle').textContent=t('常见问题','FAQ');
- $('questions').innerHTML=[ [t('这是真的吗？','Is this real?'),t('每个链接直接指向官方页面。我们不收集你填写的数据。','Each link goes directly to the official page. We don’t collect the data you enter.')],[t('谁能用？','Who can use it?'),t('任何人。','Anyone.')],[t('要钱吗？','Does it cost anything?'),t('Northwest 第一个符合条件的域名免费，需绑卡验证，不扣费。Cloudflare Pages 有免费套餐，熊宝聊译开源免费。具体条件以各官网为准。','Northwest offers the first eligible domain free once you verify your card at no charge. Cloudflare Pages has a free plan. Piko Chat Translator is free and open source. Each provider’s terms apply.')]].map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join('');
+ $('questions').innerHTML=[ [t('这是真的吗？','Is this real?'),t('每个链接直接指向官方页面。我们不收集你填写的数据。','Each link goes directly to the official page. We don’t collect the data you enter.')],[t('谁能用？','Who can use it?'),t('任何人。','Anyone.')],[t('要钱吗？','Does it cost anything?'),t('Northwest 第一个符合条件的域名免费，需绑卡验证，不扣费。Cloudflare Pages 有免费套餐，Email Routing 免费。具体条件以各官网为准。','Northwest offers the first eligible domain free once you verify your card at no charge. Cloudflare Pages has a free plan. Email Routing is free. Each provider’s terms apply.')]].map(([q,r])=>`<div><h3>${q}</h3><p>${r}</p></div>`).join('');
  $('name').textContent=t('熊宝 Piko Wave','Piko Wave');$('date').textContent=t('核查日期','Checked')+' 2026-12-21';save();tick();
 }
 function tick(){
  const ms=remaining();if(ms<=0&&!expired)return render();
- $('clock').innerHTML=expired?'00:00:00':icon('M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2')+[3600,60,1].map((d,i)=>String(Math.floor(Math.ceil(ms/1000)/d)%(i?60:100)).padStart(2,'0')).join(':');
+ $('clock').innerHTML=[3600,60,1].map((d,i)=>`<span><b>${String(Math.floor(Math.ceil(Math.max(0,ms)/1000)/d)%(i?60:100)).padStart(2,'0')}</b><small>${[t('时','hrs'),t('分','min'),t('秒','sec')][i]}</small></span>`).join('');
  $('manual').hidden=expired||s.done!==1||!(s.fast>=2||s.pendingAt&&Date.now()-s.pendingAt>=12000);
 }
 function unlock(){if(s.done!==1||remaining()<=0)return tick();s.pendingAt=s.leftAt=null;s.done=2;render();requestAnimationFrame(()=>{if(s.done===2){s.done=3;render()}})}
